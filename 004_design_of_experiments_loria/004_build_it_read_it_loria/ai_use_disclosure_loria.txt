@@ -1,0 +1,12 @@
+AI Disclosure
+
+AI tool used: Claude AI (by Anthropic)
+
+Claude AI was used to:
+
+- Simplify the activity instructions.
+- Provide detailed instructions on how to use DOE Workbench and what to do for each case.
+- Explain the results of each case and how to correct errors caused by the given data, when necessary.
+- Teach me how to perform the hand check and other calculations needed to verify the results and present them in my explanations.
+- Improve the grammar and construction of ideas in my explanations and conclusion, correct some of the ideas I presented, and add information when necessary.
+- Create the case sheet layout, which consists of PNG files, screenshots taken from DOE Workbench, and explanations for each case.
